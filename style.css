@@ -1,0 +1,74 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+nav{
+    display: flex;
+    gap: 5em;
+    background-color: black;
+    color: white;
+    justify-content:space-between;
+
+}
+nav ul{
+    display: flex;
+    list-style-type: none;
+    gap: 5em;
+    font-family: none;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+    text-decoration: none;
+
+}
+nav ul li a {
+    text-decoration: none;
+    align-items: center;
+    margin-top: 50px;
+    color: beige;
+    justify-content: center;
+    text-align: center;
+    padding: 30px;   
+}
+.button1{
+    margin-top: 50px;
+    border-radius:50px;
+    background-color: green;
+    color: white;
+    cursor: pointer;
+}
+.button2{
+    border-radius: 50px;
+    background-color: blue;
+    color: antiquewhite;
+    cursor: pointer;
+}
+nav h3{
+    justify-content: center;
+    align-items: center;
+    padding-top: 40px;
+    
+    
+}
+body{
+    background-color: brown;
+}
+.grid{
+    display: grid;
+    grid-template-columns: 400px 600px 800px;
+    grid-template-rows: 300px 400px 600px;
+    gap: 5em;
+}
+#button1{
+    background-color: black;
+    color: aqua;
+    border-color: black;
+    border-width: 5px;
+    border-style: solid;
+    cursor: pointer;
+    border-radius: 50px;
+}
+nav ul li a:hover{
+    color: aqua;
+    margin-top: 40px;
+}
